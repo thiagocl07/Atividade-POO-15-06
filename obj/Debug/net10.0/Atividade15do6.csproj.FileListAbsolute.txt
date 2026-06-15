@@ -1,0 +1,14 @@
+C:\POO\Atividade15do6\bin\Debug\net10.0\Atividade15do6.exe
+C:\POO\Atividade15do6\bin\Debug\net10.0\Atividade15do6.deps.json
+C:\POO\Atividade15do6\bin\Debug\net10.0\Atividade15do6.runtimeconfig.json
+C:\POO\Atividade15do6\bin\Debug\net10.0\Atividade15do6.dll
+C:\POO\Atividade15do6\bin\Debug\net10.0\Atividade15do6.pdb
+C:\POO\Atividade15do6\obj\Debug\net10.0\Atividade15do6.GeneratedMSBuildEditorConfig.editorconfig
+C:\POO\Atividade15do6\obj\Debug\net10.0\Atividade15do6.AssemblyInfoInputs.cache
+C:\POO\Atividade15do6\obj\Debug\net10.0\Atividade15do6.AssemblyInfo.cs
+C:\POO\Atividade15do6\obj\Debug\net10.0\Atividade15do6.csproj.CoreCompileInputs.cache
+C:\POO\Atividade15do6\obj\Debug\net10.0\Atividade15do6.dll
+C:\POO\Atividade15do6\obj\Debug\net10.0\refint\Atividade15do6.dll
+C:\POO\Atividade15do6\obj\Debug\net10.0\Atividade15do6.pdb
+C:\POO\Atividade15do6\obj\Debug\net10.0\Atividade15do6.genruntimeconfig.cache
+C:\POO\Atividade15do6\obj\Debug\net10.0\ref\Atividade15do6.dll
